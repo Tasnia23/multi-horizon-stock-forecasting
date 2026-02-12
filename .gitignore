@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pyc
+models/
+*.keras
+*.h5
+*.pkl
+.env
