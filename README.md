@@ -17,23 +17,23 @@ An interactive stock forecasting dashboard using LSTM models for multi-horizon p
 ## Dashboard Preview
 
 ### 1. Main Dashboard
-![Main Dashboard](assets/dashboard_main.png)
+![Main Dashboard](assets/dashboard_main.jpeg)
 
 
 ### 2. Price Chart View
-![Price Chart](assets/price_chart.png)
+![Price Chart](assets/price_chart.jpeg)
 
 
 ### 3. Forecast Analysis
-![Analysis View](assets/analysis_view.png)
+![Analysis View](assets/analysis_view.jpeg)
 
 
 ### 4. Sidebar Configuration
-![Sidebar](assets/sidebar.png)
+![Sidebar](assets/sidebar.jpeg)
 
 
 ### 5. Multi-Horizon Forecast Example
-![Forecast Example](assets/forecast_example.png)
+![Forecast Example](assets/forecast_example.jpeg)
 
 
 
